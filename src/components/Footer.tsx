@@ -39,7 +39,7 @@ const Footer = () => {
             transition={{ delay: 0.2 }}
             className="text-sm text-gray-500 dark:text-gray-400"
           >
-            © {currentYear} Developer Portfolio. All rights reserved.
+            © {currentYear} SubhankarDev Portfolio. All rights reserved.
           </motion.p>
         </motion.div>
       </div>
