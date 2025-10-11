@@ -132,7 +132,7 @@ const Hero = () => {
                 className="absolute inset-0 rounded-full bg-gradient-to-r from-blue-400 to-purple-500 opacity-20"
               />
               <img
-                src="../assets/dp.jpg"
+                src="../assets/profile.png"
                 alt="Profile"
                 className="w-80 h-80 rounded-full object-cover border-8 border-white dark:border-gray-800 shadow-2xl"
               />
