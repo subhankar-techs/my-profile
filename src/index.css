@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .typewriter {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .typewriter::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: white;
+    animation: typewriter 2s steps(40) 1s forwards;
+  }
+  
+  .dark .typewriter::before {
+    background: #1f2937;
+  }
+  
+  .typewriter::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 0.125em;
+    background: #3b82f6;
+    animation: typewriter 2s steps(40) 1s forwards, blink 1s steps(40) infinite 3s;
+  }
+}
