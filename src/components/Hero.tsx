@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowDown, Github, Instagram, Linkedin, Mail, Twitter } from 'lucide-react';
 
 const Hero = () => {
   const [displayText, setDisplayText] = useState('');
@@ -88,6 +88,7 @@ const Hero = () => {
                 View My Work
               </motion.button>
               <motion.button
+                onClick={() => window.open('../assets/SUBHANKAR-MANNA.pdf', '_blank')}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="px-8 py-3 border-2 border-blue-600 text-blue-600 dark:text-blue-400 rounded-lg hover:bg-blue-600 hover:text-white transition-colors"
@@ -103,9 +104,11 @@ const Hero = () => {
               className="flex gap-4 justify-center lg:justify-start"
             >
               {[
-                { icon: Github, href: '#' },
-                { icon: Linkedin, href: '#' },
-                { icon: Mail, href: '#' }
+                { icon: Github, href: 'https://github.com/subhankar-techs/' },
+                { icon: Linkedin, href: 'https://www.linkedin.com/in/subhankar-techs/' },
+                { icon: Mail, href: 'mailto:subhankar.techs@gmail.com' },
+                { icon: Twitter, href: 'https://twitter.com/subhankar_techs' },
+                { icon: Instagram, href: 'https://www.instagram.com/subhankar.techs/' }
               ].map((social, index) => (
                 <motion.a
                   key={index}
