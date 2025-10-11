@@ -88,7 +88,7 @@ const Hero = () => {
                 View My Work
               </motion.button>
               <motion.button
-                onClick={() => window.open('../assets/SUBHANKAR-MANNA.pdf', '_blank')}
+                onClick={() => window.open('https://drive.google.com/file/d/1ggosvymIfwzMR3QFRZ7d_zM0wwwDNUxV/view?usp=drive_link', '_blank')}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="px-8 py-3 border-2 border-blue-600 text-blue-600 dark:text-blue-400 rounded-lg hover:bg-blue-600 hover:text-white transition-colors"
@@ -135,7 +135,7 @@ const Hero = () => {
                 className="absolute inset-0 rounded-full bg-gradient-to-r from-blue-400 to-purple-500 opacity-20"
               />
               <img
-                src="../assets/profile.png"
+                src="../public/profile.png"
                 alt="Profile"
                 className="w-80 h-80 rounded-full object-cover border-8 border-white dark:border-gray-800 shadow-2xl"
               />

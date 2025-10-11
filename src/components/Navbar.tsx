@@ -26,7 +26,7 @@ const Navbar = () => {
               <div className="absolute -top-1 -right-1 w-3 h-3 bg-green-400 rounded-full animate-pulse" />
             </div>
             <span className="text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-              DevPortfolio
+              SubhankarDev
             </span>
           </motion.div>
 
