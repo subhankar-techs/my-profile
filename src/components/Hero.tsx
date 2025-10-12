@@ -54,7 +54,7 @@ const Hero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-4">
+              className="text-4xl md:text-4.5xl font-bold text-gray-900 dark:text-white mb-2">
                 
               Hi, I'm{' '}
               <span className="text-blue-600 dark:text-blue-400 relative inline-block min-w-[280px] text-left">
@@ -71,7 +71,7 @@ const Hero = () => {
               transition={{ delay: 0.4 }}
               className="text-xl text-gray-600 dark:text-gray-300 mb-8"
             >
-              Full Stack Developer passionate about creating amazing web experiences
+              Full Stack Developer passionate about creating amazing web experiences.
             </motion.p>
 
             <motion.div
@@ -81,6 +81,7 @@ const Hero = () => {
               className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-8"
             >
               <motion.button
+                onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"

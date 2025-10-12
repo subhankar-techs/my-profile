@@ -14,24 +14,22 @@ const About = () => {
       description: 'Built scalable web applications using modern technologies'
     },
     {
-      year: '2020',
-      title: 'Frontend Developer',
-      description: 'Started my journey in web development'
+      year: '2025',
+      title: 'Master of Computer Application',
+      description: 'Completed advanced studies in Computer Applications from Calcutta Institute of Technology'
     },
     {
-      year: '2019',
-      title: 'Computer Science Graduate',
-      description: 'Graduated with honors in Computer Science'
+      year: '2023',
+      title: 'Bachelor of Computer Application',
+      description: 'Graduated with honors in Computer Applications from Vidyasagar University'
     }
   ];
 
   const interests = [
     'Clean Code Architecture',
     'Open Source Contributions',
-    'Machine Learning',
-    'Mobile Development',
-    'Cloud Computing',
-    'UI/UX Design'
+    'Web Development',
+    'Backend APIs'
   ];
 
   return (
