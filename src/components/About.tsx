@@ -3,15 +3,11 @@ import { Calendar, MapPin, Heart } from 'lucide-react';
 
 const About = () => {
   const timeline = [
+
     {
-      year: '2024',
-      title: 'Senior Full Stack Developer',
-      description: 'Leading development of enterprise applications'
-    },
-    {
-      year: '2022',
+      year: '2025',
       title: 'Full Stack Developer',
-      description: 'Built scalable web applications using modern technologies'
+      description: 'Starting my professional journey on impactful projects'
     },
     {
       year: '2025',
