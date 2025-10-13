@@ -1,43 +1,15 @@
 import { motion } from 'framer-motion';
-import { 
-  FaReact, 
-  FaJs, 
-  FaNodeJs, 
-  FaPython, 
-  FaHtml5,  
-  FaGitAlt 
-} from 'react-icons/fa';
-import { 
-  SiTypescript, 
-  SiMongodb, 
-  SiPostman, 
-  SiTailwindcss 
-} from 'react-icons/si';
+import { SKILLS } from './Constants';
 
 const Skills = () => {
-  const skills = [
-    { name: 'React/Next.js', level: 80, icon: FaReact, color: '#61DAFB' },
-    { name: 'JavaScript', level: 70, icon: FaJs, color: '#F7DF1E' },
-    { name: 'TypeScript', level: 85, icon: SiTypescript, color: '#3178C6' },
-    { name: 'Node.js', level: 80, icon: FaNodeJs, color: '#339933' },
-    { name: 'Python', level: 60, icon: FaPython, color: '#3776AB' },
-    { name: 'MongoDB', level: 80, icon: SiMongodb, color: '#47A248' },
-    { name: 'Postman', level: 85, icon: SiPostman, color: '#FF6C37' },
-    { name: 'HTML & CSS', level: 90, icon: FaHtml5, color: '#E34F26' },
-    { name: 'Tailwind CSS', level: 70, icon: SiTailwindcss, color: '#06B6D4' },
-    { name: 'Git & GitHub', level: 85, icon: FaGitAlt, color: '#F05032' },
-
-    // { name: 'AWS', level: 65, icon: Globe },
-    // { name: 'React Native', level: 60, icon: Smartphone },
-    // { name: 'Docker', level: 55, icon: Globe }
-  ];
+  const skills = SKILLS;
 
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.1
+        staggerChildren: 0.3
       }
     }
   };
@@ -71,7 +43,7 @@ const Skills = () => {
           viewport={{ once: true }}
           className="grid grid-cols-1 md:grid-cols-2 gap-8"
         >
-          {skills.map((skill, index) => (
+          {SKILLS.map((skill, index) => (
             <motion.div
               key={skill.name}
               variants={itemVariants}

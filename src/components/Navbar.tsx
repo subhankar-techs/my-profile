@@ -2,12 +2,13 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Menu, X, Sun, Moon, Code2 } from 'lucide-react';
 import { useTheme } from '../hooks/useTheme';
+import { NAV_ITEMS, BRAND_NAME } from './Constants';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const { isDark, toggleTheme } = useTheme();
 
-  const navItems = ['Home', 'Skills', 'Projects', 'About', 'Contact'];
+  const navItems = NAV_ITEMS;
 
   return (
     <>
@@ -27,7 +28,7 @@ const Navbar = () => {
                 <div className="absolute -top-1 -right-1 w-2 h-2 bg-green-400 rounded-full animate-pulse" />
               </div>
               <span className="text-lg font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                SubhankarDev
+                {BRAND_NAME}
               </span>
             </motion.div>
 

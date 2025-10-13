@@ -1,53 +1,16 @@
 import { motion } from 'framer-motion';
 import { ExternalLink, Github } from 'lucide-react';
-import { Project } from '../types';
+import { PROJECTS } from './Constants';
 
 const Projects = () => {
-  const projects: Project[] = [
-    {
-      id: 1,
-      title: 'E-Commerce Platform',
-      description: 'Full-stack e-commerce solution with React, Node.js, and MongoDB',
-      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop',
-      technologies: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-      demoUrl: '#',
-      githubUrl: '#'
-    },
-    {
-      id: 2,
-      title: 'Task Management App',
-      description: 'Collaborative task management with real-time updates',
-      image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=500&h=300&fit=crop',
-      technologies: ['Next.js', 'TypeScript', 'Prisma', 'Socket.io'],
-      demoUrl: '#',
-      githubUrl: '#'
-    },
-    {
-      id: 3,
-      title: 'Weather Dashboard',
-      description: 'Beautiful weather app with location-based forecasts',
-      image: 'https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=300&fit=crop',
-      technologies: ['React', 'OpenWeather API', 'Chart.js'],
-      demoUrl: '#',
-      githubUrl: '#'
-    },
-    {
-      id: 4,
-      title: 'Social Media Dashboard',
-      description: 'Analytics dashboard for social media management',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=300&fit=crop',
-      technologies: ['Vue.js', 'D3.js', 'Express', 'PostgreSQL'],
-      demoUrl: '#',
-      githubUrl: '#'
-    }
-  ];
+  const projects = PROJECTS;
 
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.2
+        staggerChildren: 0.3
       }
     }
   };
@@ -81,7 +44,7 @@ const Projects = () => {
           viewport={{ once: true }}
           className="grid grid-cols-1 md:grid-cols-2 gap-8"
         >
-          {projects.map((project) => (
+          {PROJECTS.map((project) => (
             <motion.div
               key={project.id}
               variants={itemVariants}

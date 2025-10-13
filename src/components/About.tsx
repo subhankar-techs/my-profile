@@ -1,32 +1,11 @@
 import { motion } from 'framer-motion';
 import { Calendar, MapPin, Heart } from 'lucide-react';
+import { ABOUT_TIMELINE, ABOUT_INTERESTS, ABOUT_MISSION } from './Constants';
 
 const About = () => {
-  const timeline = [
+  const timeline = ABOUT_TIMELINE;
 
-    {
-      year: '2025',
-      title: 'Full Stack Developer',
-      description: 'Starting my professional journey on impactful projects'
-    },
-    {
-      year: '2025',
-      title: 'Master of Computer Application',
-      description: 'Completed advanced studies in Computer Applications from Calcutta Institute of Technology'
-    },
-    {
-      year: '2023',
-      title: 'Bachelor of Computer Application',
-      description: 'Graduated with honors in Computer Applications from Vidyasagar University'
-    }
-  ];
-
-  const interests = [
-    'Clean Code Architecture',
-    'Open Source Contributions',
-    'Web Development',
-    'Backend APIs'
-  ];
+  const interests = ABOUT_INTERESTS;
 
   return (
     <section id="about" className="py-20 bg-white dark:bg-gray-900">
@@ -60,9 +39,7 @@ const About = () => {
                 </h3>
               </div>
               <p className="text-gray-600 dark:text-gray-300">
-                I believe in creating digital solutions that make a real difference in people's lives. 
-                My goal is to bridge the gap between complex technology and user-friendly experiences, 
-                ensuring that every project I work on delivers both functionality and delight.
+                {ABOUT_MISSION}
               </p>
             </div>
 
@@ -111,7 +88,7 @@ const About = () => {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    transition={{ delay: index * 0.1 }}
+                    transition={{ delay: index * 0.4 }}
                     className="relative pl-8 border-l-2 border-blue-200 dark:border-blue-800 last:border-l-0"
                   >
                     <div className="absolute -left-2 top-0 w-4 h-4 bg-blue-600 rounded-full" />

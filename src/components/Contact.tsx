@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter, Instagram } from 'lucide-react';
+import { Send } from 'lucide-react';
 import { ContactForm } from '../types';
+import { CONTACT_FORM_ENDPOINT, CONTACT_INFO, CONTACT_SOCIAL_LINKS } from './Constants';
 
 interface ContactProps {
   onSubmit: (data: ContactForm) => void;
@@ -21,7 +22,7 @@ const Contact = ({ onSubmit }: ContactProps) => {
     setIsSubmitting(true);
     
     try {
-      const response = await fetch('https://formspree.io/f/mgvnnqoo', {
+      const response = await fetch(CONTACT_FORM_ENDPOINT, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -54,33 +55,9 @@ const Contact = ({ onSubmit }: ContactProps) => {
     });
   };
 
-  const contactInfo = [
-    {
-      icon: Mail,
-      label: 'Email',
-      value: 'subhankar.techs@gmail.com',
-      href: 'mailto:subhankar.techs@gmail.com'
-    },
-    {
-      icon: Phone,
-      label: 'Phone',
-      value: '+91 8167002090',
-      href: 'tel:+918167002090'
-    },
-    {
-      icon: MapPin,
-      label: 'Location',
-      value: 'Panskura, West Bengal, India',
-      href: 'https://maps.app.goo.gl/MsSfCxhogDVYrLYq8'
-    }
-  ];
+  const contactInfo = CONTACT_INFO;
 
-  const socialLinks = [
-    { icon: Github, href: 'https://github.com/subhankar-techs/', label: 'GitHub', color: '#333333' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/subhankar-techs/', label: 'LinkedIn', color: '#0077B5' },
-    { icon: Twitter, href: 'https://twitter.com/subhankar_techs', label: 'Twitter', color: '#1DA1F2' },
-    { icon: Instagram, href: 'https://www.instagram.com/subhankar.techs/', label: 'Instagram', color: '#E4405F' }
-  ];
+  const socialLinks = CONTACT_SOCIAL_LINKS;
 
   return (
     <section id="contact" className="py-20 bg-gray-50 dark:bg-gray-800">
@@ -118,7 +95,7 @@ const Contact = ({ onSubmit }: ContactProps) => {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    transition={{ delay: index * 0.1 }}
+                    transition={{ delay: index * 0.2 }}
                     className="flex items-center p-4 bg-white dark:bg-gray-900 rounded-lg hover:shadow-lg transition-shadow"
                   >
                     <div className="p-3 bg-blue-100 dark:bg-blue-900 rounded-lg mr-4">

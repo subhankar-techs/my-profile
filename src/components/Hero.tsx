@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, Github, Instagram, Linkedin, Mail, Twitter } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
+import { HERO_WORDS, HERO_DESCRIPTION, HERO_CV_URL, HERO_SOCIAL_LINKS } from './Constants';
 
 const Hero = () => {
   const [displayText, setDisplayText] = useState('');
@@ -8,7 +9,7 @@ const Hero = () => {
   const [isDeleting, setIsDeleting] = useState(false);
   const [showCursor, setShowCursor] = useState(true);
   
-  const words = ['Full Stack Developer', 'Problem Solver'];
+  const words = HERO_WORDS;
 
   useEffect(() => {
     const currentWord = words[currentWordIndex];
@@ -47,7 +48,7 @@ const Hero = () => {
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 2.0 }}
             className="text-center lg:text-left">
 
             <motion.h1
@@ -71,7 +72,7 @@ const Hero = () => {
               transition={{ delay: 0.4 }}
               className="text-base sm:text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-6 sm:mb-8"
             >
-              Full Stack Developer passionate about creating amazing web experiences.
+              {HERO_DESCRIPTION}
             </motion.p>
 
             <motion.div
@@ -89,7 +90,7 @@ const Hero = () => {
                 View My Work
               </motion.button>
               <motion.button
-                onClick={() => window.open('https://drive.google.com/file/d/1ggosvymIfwzMR3QFRZ7d_zM0wwwDNUxV/view?usp=drive_link', '_blank')}
+                onClick={() => window.open(HERO_CV_URL, '_blank')}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="px-6 sm:px-8 py-2 sm:py-3 border-2 border-blue-600 text-blue-600 dark:text-blue-200 rounded-lg hover:bg-blue-600 hover:text-white transition-colors duration-200 cursor-pointer text-sm sm:text-base"
@@ -104,13 +105,7 @@ const Hero = () => {
               transition={{ delay: 0.8 }}
               className="flex gap-4 justify-center lg:justify-start"
             >
-              {[
-                { icon: Github, href: 'https://github.com/subhankar-techs/', color: '#333333' },
-                { icon: Linkedin, href: 'https://www.linkedin.com/in/subhankar-techs/', color: '#0077B5' },
-                { icon: Mail, href: 'mailto:subhankar.techs@gmail.com', color: '#EA4335' },
-                { icon: Twitter, href: 'https://twitter.com/subhankar_techs', color: '#1DA1F2' },
-                { icon: Instagram, href: 'https://www.instagram.com/subhankar.techs/', color: '#E4405F' }
-              ].map((social, index) => (
+              {HERO_SOCIAL_LINKS.map((social, index) => (
                 <motion.a
                   key={index}
                   href={social.href}

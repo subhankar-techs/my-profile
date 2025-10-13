@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Heart, Code } from 'lucide-react';
+import { FOOTER_MADE_WITH_TEXT, FOOTER_TECH_STACK, FOOTER_COPYRIGHT } from './Constants';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -21,14 +22,14 @@ const Footer = () => {
               <Heart className="w-5 h-5 text-red-500" />
             </motion.div>
             <p className="text-gray-600 dark:text-gray-300">
-              Made with love and lots of coffee
+              {FOOTER_MADE_WITH_TEXT}
             </p>
           </div>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-2 mb-4 text-center sm:text-left">
             <Code className="w-5 h-5 text-blue-600 dark:text-blue-400 mb-1 sm:mb-0" />
             <p className="text-sm text-gray-500 dark:text-gray-400">
-              Built with React, TypeScript, Tailwind CSS & Framer Motion
+              {FOOTER_TECH_STACK}
             </p>
             </div>
 
@@ -39,7 +40,7 @@ const Footer = () => {
             transition={{ delay: 0.2 }}
             className="text-sm text-gray-500 dark:text-gray-400"
           >
-            © {currentYear} SubhankarDev Portfolio. All rights reserved.
+            © {currentYear} {FOOTER_COPYRIGHT}
           </motion.p>
         </motion.div>
       </div>

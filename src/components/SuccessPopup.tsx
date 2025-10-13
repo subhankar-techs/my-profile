@@ -1,5 +1,6 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { CheckCircle, X } from 'lucide-react';
+import { SUCCESS_MESSAGE } from './Constants';
 
 interface SuccessPopupProps {
   isVisible: boolean;
@@ -41,7 +42,7 @@ const SuccessPopup = ({ isVisible, onClose }: SuccessPopupProps) => {
                 transition={{ delay: 0.3 }}
                 className="text-2xl font-bold text-gray-900 dark:text-white mb-2"
               >
-                Message Sent!
+                {SUCCESS_MESSAGE.title}
               </motion.h3>
               
               <motion.p
@@ -50,7 +51,7 @@ const SuccessPopup = ({ isVisible, onClose }: SuccessPopupProps) => {
                 transition={{ delay: 0.4 }}
                 className="text-gray-600 dark:text-gray-300 mb-6"
               >
-                Thank you for reaching out! I'll get back to you as soon as possible.
+                {SUCCESS_MESSAGE.description}
               </motion.p>
               
               <motion.button
@@ -62,7 +63,7 @@ const SuccessPopup = ({ isVisible, onClose }: SuccessPopupProps) => {
                 onClick={onClose}
                 className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
               >
-                Close
+                {SUCCESS_MESSAGE.buttonText}
               </motion.button>
             </div>
             
