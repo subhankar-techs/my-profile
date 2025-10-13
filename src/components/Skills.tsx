@@ -1,16 +1,35 @@
 import { motion } from 'framer-motion';
-import { Code, Database, Globe, Smartphone } from 'lucide-react';
+import { 
+  FaReact, 
+  FaJs, 
+  FaNodeJs, 
+  FaPython, 
+  FaHtml5,  
+  FaGitAlt 
+} from 'react-icons/fa';
+import { 
+  SiTypescript, 
+  SiMongodb, 
+  SiPostman, 
+  SiTailwindcss 
+} from 'react-icons/si';
 
 const Skills = () => {
   const skills = [
-    { name: 'React/Next.js', level: 90, icon: Code },
-    { name: 'TypeScript', level: 85, icon: Code },
-    { name: 'Node.js', level: 80, icon: Database },
-    { name: 'Python', level: 75, icon: Code },
-    { name: 'MongoDB', level: 70, icon: Database },
-    { name: 'AWS', level: 65, icon: Globe },
-    { name: 'React Native', level: 60, icon: Smartphone },
-    { name: 'Docker', level: 55, icon: Globe }
+    { name: 'React/Next.js', level: 80, icon: FaReact, color: '#61DAFB' },
+    { name: 'JavaScript', level: 70, icon: FaJs, color: '#F7DF1E' },
+    { name: 'TypeScript', level: 85, icon: SiTypescript, color: '#3178C6' },
+    { name: 'Node.js', level: 80, icon: FaNodeJs, color: '#339933' },
+    { name: 'Python', level: 60, icon: FaPython, color: '#3776AB' },
+    { name: 'MongoDB', level: 80, icon: SiMongodb, color: '#47A248' },
+    { name: 'Postman', level: 85, icon: SiPostman, color: '#FF6C37' },
+    { name: 'HTML & CSS', level: 90, icon: FaHtml5, color: '#E34F26' },
+    { name: 'Tailwind CSS', level: 70, icon: SiTailwindcss, color: '#06B6D4' },
+    { name: 'Git & GitHub', level: 85, icon: FaGitAlt, color: '#F05032' },
+
+    // { name: 'AWS', level: 65, icon: Globe },
+    // { name: 'React Native', level: 60, icon: Smartphone },
+    // { name: 'Docker', level: 55, icon: Globe }
   ];
 
   const containerVariants = {
@@ -56,17 +75,17 @@ const Skills = () => {
             <motion.div
               key={skill.name}
               variants={itemVariants}
-              className="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl"
+              className="bg-gray-50 dark:bg-gray-800 p-4 sm:p-6 rounded-xl"
             >
               <div className="flex items-center mb-4">
-                <div className="p-2 bg-blue-100 dark:bg-blue-900 rounded-lg mr-4">
-                  <skill.icon className="w-6 h-6 text-blue-600 dark:text-blue-400" />
+                <div className="p-2 bg-gray-100 dark:bg-gray-700 rounded-lg mr-4">
+                  <skill.icon className="w-5 h-5 sm:w-6 sm:h-6" style={{ color: skill.color }} />
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
+                  <h3 className="text-base sm:text-lg font-semibold text-gray-900 dark:text-white">
                     {skill.name}
                   </h3>
-                  <span className="text-sm text-gray-500 dark:text-gray-400">
+                  <span className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">
                     {skill.level}%
                   </span>
                 </div>

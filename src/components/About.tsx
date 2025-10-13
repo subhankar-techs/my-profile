@@ -54,7 +54,7 @@ const About = () => {
           >
             <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl">
               <div className="flex items-center mb-4">
-                <MapPin className="w-6 h-6 text-blue-600 dark:text-blue-400 mr-3" />
+                <MapPin className="w-6 h-6 text-blue-600 dark:text-blue-400 hover:text-green-500 transition-colors mr-3" />
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white">
                   My Mission
                 </h3>
@@ -68,7 +68,7 @@ const About = () => {
 
             <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl">
               <div className="flex items-center mb-4">
-                <Heart className="w-6 h-6 text-red-500 mr-3" />
+                <Heart className="w-6 h-6 text-red-500 hover:text-pink-500 transition-colors mr-3" />
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white">
                   What I Love Building
                 </h3>
@@ -98,7 +98,7 @@ const About = () => {
           >
             <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl">
               <div className="flex items-center mb-6">
-                <Calendar className="w-6 h-6 text-blue-600 dark:text-blue-400 mr-3" />
+                <Calendar className="w-6 h-6 text-blue-600 dark:text-blue-400 hover:text-purple-500 transition-colors mr-3" />
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white">
                   My Journey
                 </h3>

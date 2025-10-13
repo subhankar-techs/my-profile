@@ -76,10 +76,10 @@ const Contact = ({ onSubmit }: ContactProps) => {
   ];
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/subhankar-techs/', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/subhankar-techs/', label: 'LinkedIn' },
-    { icon: Twitter, href: 'https://twitter.com/subhankar_techs', label: 'Twitter' },
-    { icon: Instagram, href: 'https://www.instagram.com/subhankar.techs/', label: 'Instagram' }
+    { icon: Github, href: 'https://github.com/subhankar-techs/', label: 'GitHub', color: '#333333' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/subhankar-techs/', label: 'LinkedIn', color: '#0077B5' },
+    { icon: Twitter, href: 'https://twitter.com/subhankar_techs', label: 'Twitter', color: '#1DA1F2' },
+    { icon: Instagram, href: 'https://www.instagram.com/subhankar.techs/', label: 'Instagram', color: '#E4405F' }
   ];
 
   return (
@@ -151,10 +151,13 @@ const Contact = ({ onSubmit }: ContactProps) => {
                     viewport={{ once: true }}
                     transition={{ delay: index * 0.1 }}
                     whileHover={{ scale: 1.1, y: -2 }}
-                    className="p-3 bg-white dark:bg-gray-900 rounded-lg shadow-lg hover:shadow-xl transition-shadow"
+                    className="p-3 bg-white dark:bg-gray-900 rounded-lg shadow-lg hover:shadow-xl transition-shadow group"
                     aria-label={social.label}
                   >
-                    <social.icon className="w-6 h-6 text-gray-700 dark:text-gray-300" />
+                    <social.icon 
+                      className="w-6 h-6 text-gray-700 dark:text-gray-300 group-hover:text-[var(--brand-color)] transition-colors" 
+                      style={{ '--brand-color': social.color } as React.CSSProperties}
+                    />
                   </motion.a>
                 ))}
               </div>
