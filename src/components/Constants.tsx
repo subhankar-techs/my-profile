@@ -56,8 +56,12 @@ export const ABOUT_INTERESTS = [
 
 export const ABOUT_MISSION = "I believe in creating digital solutions that make a real difference in people's lives. My goal is to bridge the gap between complex technology and user-friendly experiences, ensuring that every project I work on delivers both functionality and delight.";
 
-// Contact Component Constants
-export const CONTACT_FORM_ENDPOINT = 'https://formspree.io/f/mgvnnqoo';
+// Contact Component Constants - EmailJS Configuration
+export const EMAILJS_CONFIG = {
+  serviceId: 'subhankardev-contactForm',
+  templateId: 'template_5yb850k',
+  publicKey: 'J0jLGTAb9HwEUcKjI'
+};
 
 export const CONTACT_INFO = [
   {

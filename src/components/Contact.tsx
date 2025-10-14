@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send } from 'lucide-react';
+import emailjs from '@emailjs/browser';
 import { ContactForm } from '../types';
-import { CONTACT_FORM_ENDPOINT, CONTACT_INFO, CONTACT_SOCIAL_LINKS } from './Constants';
+import { EMAILJS_CONFIG, CONTACT_INFO, CONTACT_SOCIAL_LINKS } from './Constants';
 
 interface ContactProps {
   onSubmit: (data: ContactForm) => void;
@@ -22,24 +23,19 @@ const Contact = ({ onSubmit }: ContactProps) => {
     setIsSubmitting(true);
     
     try {
-      const response = await fetch(CONTACT_FORM_ENDPOINT, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
+      await emailjs.send(
+        EMAILJS_CONFIG.serviceId,
+        EMAILJS_CONFIG.templateId,
+        {
+          from_name: formData.name,
+          from_email: formData.email,
           message: formData.message,
-        }),
-      });
+        },
+        EMAILJS_CONFIG.publicKey
+      );
       
-      if (response.ok) {
-        onSubmit(formData);
-        setFormData({ name: '', email: '', message: '' });
-      } else {
-        throw new Error('Failed to send message');
-      }
+      onSubmit(formData);
+      setFormData({ name: '', email: '', message: '' });
     } catch (error) {
       console.error('Error:', error);
       alert('Failed to send message. Please try again.');
@@ -152,7 +148,7 @@ const Contact = ({ onSubmit }: ContactProps) => {
             <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
               Send Message
             </h3>
-            <form onSubmit={handleSubmit} className="space-y-6" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
                   Name
