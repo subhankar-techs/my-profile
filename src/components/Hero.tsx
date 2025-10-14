@@ -93,7 +93,7 @@ const Hero = () => {
                 onClick={() => window.open(HERO_CV_URL, '_blank')}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="px-6 sm:px-8 py-2 sm:py-3 border-2 border-blue-600 text-blue-600 dark:text-blue-200 rounded-lg hover:bg-blue-600 hover:text-white transition-colors duration-200 cursor-pointer text-sm sm:text-base"
+                className="px-6 sm:px-8 py-2 sm:py-3 border-2 border-blue-600 text-blue-600 dark:text-blue-200 rounded-lg hover:bg-blue-600 hover:text-white transition-colors duration-300 cursor-pointer text-sm sm:text-base"
               >
                 Download CV
               </motion.button>

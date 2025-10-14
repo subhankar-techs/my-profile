@@ -37,9 +37,14 @@ const Navbar = () => {
                 <motion.a
                   key={item}
                   href={`#${item.toLowerCase()}`}
-                  className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                  className="relative overflow-hidden rounded-full text-grey-700 dark:text-gray-300 px-3 py-2 transition-all duration-300 group"
                 >
-                  {item}
+                  <span className="absolute inset-0 rounded-full bg-blue-500 scale-0 group-hover:scale-100 transition-transform duration-300 opacity-30">
+                  </span>
+
+                  <span className="relative z-10">
+                    {item}
+                  </span>
                 </motion.a>
               ))}
               <motion.button

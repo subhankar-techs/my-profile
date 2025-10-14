@@ -98,48 +98,48 @@ export const BRAND_NAME = 'SubhankarDev';
 
 // Projects Component Constants
 export const PROJECTS: Project[] = [
-  {
-    id: 1,
-    title: 'E-Commerce Platform',
-    description: 'Full-stack e-commerce solution with React, Node.js, and MongoDB',
-    image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop',
-    technologies: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-    demoUrl: '#',
-    githubUrl: '#'
-  },
-  {
-    id: 2,
-    title: 'Task Management App',
-    description: 'Collaborative task management with real-time updates',
-    image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=500&h=300&fit=crop',
-    technologies: ['Next.js', 'TypeScript', 'Prisma', 'Socket.io'],
-    demoUrl: '#',
-    githubUrl: '#'
-  },
-  {
-    id: 3,
-    title: 'Weather Dashboard',
-    description: 'Beautiful weather app with location-based forecasts',
-    image: 'https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=300&fit=crop',
-    technologies: ['React', 'OpenWeather API', 'Chart.js'],
-    demoUrl: '#',
-    githubUrl: '#'
-  },
-  {
-    id: 4,
-    title: 'Social Media Dashboard',
-    description: 'Analytics dashboard for social media management',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=300&fit=crop',
-    technologies: ['Vue.js', 'D3.js', 'Express', 'PostgreSQL'],
-    demoUrl: '#',
-    githubUrl: '#'
-  }
+  // {
+  //   id: 1,
+  //   title: 'E-Commerce Platform',
+  //   description: 'Full-stack e-commerce solution with React, Node.js, and MongoDB',
+  //   image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop',
+  //   technologies: ['React', 'Node.js', 'MongoDB', 'Stripe'],
+  //   demoUrl: '#',
+  //   githubUrl: '#'
+  // },
+  // {
+  //   id: 2,
+  //   title: 'Task Management App',
+  //   description: 'Collaborative task management with real-time updates',
+  //   image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=500&h=300&fit=crop',
+  //   technologies: ['Next.js', 'TypeScript', 'Prisma', 'Socket.io'],
+  //   demoUrl: '#',
+  //   githubUrl: '#'
+  // },
+  // {
+  //   id: 3,
+  //   title: 'Weather Dashboard',
+  //   description: 'Beautiful weather app with location-based forecasts',
+  //   image: 'https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=300&fit=crop',
+  //   technologies: ['React', 'OpenWeather API', 'Chart.js'],
+  //   demoUrl: '#',
+  //   githubUrl: '#'
+  // },
+  // {
+  //   id: 4,
+  //   title: 'Social Media Dashboard',
+  //   description: 'Analytics dashboard for social media management',
+  //   image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=300&fit=crop',
+  //   technologies: ['Vue.js', 'D3.js', 'Express', 'PostgreSQL'],
+  //   demoUrl: '#',
+  //   githubUrl: '#'
+  // }
 ];
 
 // Skills Component Constants
 export const SKILLS = [
-  { name: 'React/Next.js', level: 80, icon: FaReact, color: '#61DAFB' },
-  { name: 'JavaScript', level: 70, icon: FaJs, color: '#F7DF1E' },
+  { name: 'React/Next.js', level: 80, icon: FaReact, color: '#00B0D4' },
+  { name: 'JavaScript', level: 70, icon: FaJs, color: '#C5B800' },
   { name: 'TypeScript', level: 85, icon: SiTypescript, color: '#3178C6' },
   { name: 'Node.js', level: 80, icon: FaNodeJs, color: '#339933' },
   { name: 'Python', level: 60, icon: FaPython, color: '#3776AB' },

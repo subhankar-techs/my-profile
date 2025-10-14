@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 import { SKILLS } from './Constants';
 
 const Skills = () => {
-  const skills = SKILLS;
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -47,10 +46,10 @@ const Skills = () => {
             <motion.div
               key={skill.name}
               variants={itemVariants}
-              className="bg-gray-50 dark:bg-gray-800 p-4 sm:p-6 rounded-xl"
+              className="bg-gray-50 dark:bg-gray-800 p-4 sm:p-6 rounded-xl background-shadow hover:shadow-lg transition-shadow duration-300 ease-in-out"
             >
               <div className="flex items-center mb-4">
-                <div className="p-2 bg-gray-100 dark:bg-gray-700 rounded-lg mr-4">
+                <div className="p-2 bg-gray-200 dark:bg-gray-700 rounded-lg mr-4">
                   <skill.icon className="w-5 h-5 sm:w-6 sm:h-6" style={{ color: skill.color }} />
                 </div>
                 <div className="flex-1">

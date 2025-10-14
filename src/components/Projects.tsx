@@ -3,7 +3,6 @@ import { ExternalLink, Github } from 'lucide-react';
 import { PROJECTS } from './Constants';
 
 const Projects = () => {
-  const projects = PROJECTS;
 
   const containerVariants = {
     hidden: { opacity: 0 },
