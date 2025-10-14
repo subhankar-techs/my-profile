@@ -66,6 +66,7 @@ const Contact = ({ onSubmit }: ContactProps) => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
@@ -81,6 +82,7 @@ const Contact = ({ onSubmit }: ContactProps) => {
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
             className="space-y-8"
           >
             <div>
@@ -95,7 +97,7 @@ const Contact = ({ onSubmit }: ContactProps) => {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    transition={{ delay: index * 0.2 }}
+                    transition={{ delay: index * 0.1, duration: 0.8 }}
                     className="flex items-center p-4 bg-white dark:bg-gray-900 rounded-lg hover:shadow-lg transition-shadow"
                   >
                     <div className="p-3 bg-blue-100 dark:bg-blue-900 rounded-lg mr-4">
@@ -126,7 +128,7 @@ const Contact = ({ onSubmit }: ContactProps) => {
                     initial={{ opacity: 0, scale: 0.8 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
-                    transition={{ delay: index * 0.1 }}
+                    transition={{ delay: index * 0.2 }}
                     whileHover={{ scale: 1.1, y: -2 }}
                     className="p-3 bg-white dark:bg-gray-900 rounded-lg shadow-lg hover:shadow-xl transition-shadow group"
                     aria-label={social.label}

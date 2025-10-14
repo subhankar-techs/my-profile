@@ -14,6 +14,7 @@ const About = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
@@ -57,7 +58,7 @@ const About = () => {
                     initial={{ opacity: 0, scale: 0.8 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
-                    transition={{ delay: index * 0.1 }}
+                    transition={{ delay: index * 0.3 }}
                     className="px-3 py-2 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 text-sm rounded-lg text-center"
                   >
                     {interest}
@@ -88,7 +89,7 @@ const About = () => {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    transition={{ delay: index * 0.4 }}
+                    transition={{ delay: index * 0.6 }}
                     className="relative pl-8 border-l-2 border-blue-200 dark:border-blue-800 last:border-l-0"
                   >
                     <div className="absolute -left-2 top-0 w-4 h-4 bg-blue-600 rounded-full" />

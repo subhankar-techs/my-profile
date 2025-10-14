@@ -12,6 +12,7 @@ const Footer = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
           className="text-center"
         >
           <div className="flex items-center justify-center gap-2 mb-4">
@@ -37,7 +38,7 @@ const Footer = () => {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
+            transition={{ delay: 0.4 }}
             className="text-sm text-gray-500 dark:text-gray-400"
           >
             © {currentYear} {FOOTER_COPYRIGHT}
